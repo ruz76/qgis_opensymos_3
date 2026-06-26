@@ -49,6 +49,14 @@ There are some inactive controls in the GUI, like for importing line and polygon
 # Pack for release
 
 ```bash
+cd opensymos_MUR0097/
+rm qgis_open_symos_3_0.1.1.zip
+zip -r qgis_open_symos_3_0.1.1.zip opensymos/ --exclude opensymos/.idea/\* --exclude opensymos/.git/\* --exclude opensymos/__pycache__/\*
+```
+
+# Pack for release - old version
+
+```bash
 rm qgis_open_symos_3_0.1.1.zip
 zip -r qgis_open_symos_3_0.1.1.zip qgis_opensymos_3/ --exclude qgis_opensymos_3/.idea/\* --exclude qgis_opensymos_3/.git/\* --exclude qgis_opensymos_3/__pycache__/\*
 ```
